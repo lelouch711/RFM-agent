@@ -12,7 +12,7 @@ with st.sidebar:
     st.header("Settings")
     default_db = os.getenv(
         "MYSQL_URL",
-        "mysql+pymysql://user:password@localhost:3306/analytics?charset=utf8mb4"
+        "mysql+pymysql://user:password@localhost:3306/analytics?charset=utf8mb4"  \\this is not my real password just a placeholder
     )
     db_url = st.text_input("MySQL URL", value=default_db, type="password")
     table = st.text_input("Transactions table", value="transactions")
