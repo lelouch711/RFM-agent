@@ -1,0 +1,7 @@
+streamlit
+pandas
+matplotlib
+openai
+openai-agents
+SQLAlchemy
+pymysql          # MySQL driver
